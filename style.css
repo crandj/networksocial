@@ -1,0 +1,60 @@
+body {
+    background-image: url('images/VisualArgument_Draft_LIGHT2.png');
+    background-size: 100%;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+
+#chartdiv {
+    width: 100%;
+    height: 85vh;
+}
+
+h1 {
+    color: rgb(65, 65, 107);
+    font-size: 32px;
+    text-align: center;
+}
+
+p {
+    text-align: center;
+}
+
+
+.white-box {
+    background-color: rgba(255, 255, 255, 0.75);
+        /* White with 60% opacity */
+    /* Set the box color */
+    color: black;
+    /* Set text color for readability */
+    font-size: 18px;
+    padding: 0px;
+    /* Add space inside the box */
+    border-radius: 0px;
+    /* Optional: rounded corners */
+}
+
+
+.blue-box {
+    background-color: rgba(43, 23, 100, 0.75);
+    /* White with 60% opacity */
+    /* Set the box color */
+    color: rgb(255, 255, 255);
+    /* Set text color for readability */
+    font-size: 32px;
+    text-align:center;
+    padding: 1px;
+    /* Add space inside the box */
+    border-radius: 24px;
+    /* Optional: rounded corners */
+}
+
+.bubble-box{
+    background-image: url('images/Soap-Bubble.gif');
+    background-size: 100%;
+    background-position: center;
+
+}
+
+
